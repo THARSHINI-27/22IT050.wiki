@@ -44,6 +44,14 @@ STEP 5:EXECUTING GIT COMMANDS
 
 `git remote add origin`
 
+![Screenshot 2025-02-23 142242](https://github.com/user-attachments/assets/9e59660b-2ecb-41f3-ab20-0359e9319a58)
+
+`git branch`
+`git branch -M main`
+
+![Screenshot 2025-02-23 142353 - Copy](https://github.com/user-attachments/assets/2ddec2c6-dfdd-461d-af2d-4a64838b9721)
+
+
 
 
 
