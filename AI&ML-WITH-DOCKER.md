@@ -17,19 +17,33 @@ STEP 4:Created DockerHub Account
 THARSHINI2706
 
 STEP 5:EXECUTING GIT COMMANDS
+
 `git init`
+
 ![Screenshot 2025-02-23 123518](https://github.com/user-attachments/assets/625394b3-e1b9-4c3a-b733-cfb1fbb58d7a)
 
 `git add`
+
 ![Screenshot 2025-02-23 124556](https://github.com/user-attachments/assets/4d336031-6f5e-4c23-925a-1ac9ac039a0f)
 
-`git config --global user.name "THARSHINI-27"`
+`git config --global user.name "username of github"`
+
 ![Screenshot 2025-02-23 124941](https://github.com/user-attachments/assets/f6a29bd8-a8b1-4061-b4b0-da835677ca68)
 
-`git config --global user.email "ptharshini2706@gmail.com"`
+`git config --global user.email "Github mail id"`
+
 ![Screenshot 2025-02-23 124953](https://github.com/user-attachments/assets/0d47dbbb-e35d-471b-96ae-7b143c502b2d)
 
 `git commit -m "can add some text"`
+
 ![Screenshot 2025-02-23 125448](https://github.com/user-attachments/assets/ea2edadd-2c0f-4dda-a864-65fc307c2ab3)
+
+`git log`
+
+![Screenshot 2025-02-23 140325](https://github.com/user-attachments/assets/6f3b6185-16e9-4fc5-88b3-2cecf9379c6a)
+
+`git remote add origin`
+
+
 
 
