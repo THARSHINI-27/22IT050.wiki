@@ -51,7 +51,14 @@ STEP 5:EXECUTING GIT COMMANDS
 
 ![Screenshot 2025-02-23 142353 - Copy](https://github.com/user-attachments/assets/2ddec2c6-dfdd-461d-af2d-4a64838b9721)
 
+`git push origin -u main`
+
+![Screenshot 2025-02-23 143659](https://github.com/user-attachments/assets/393f1acc-bdc7-4883-b845-65b6a7be371b)
 
 
+if already created an README.md file (SOLUTION):
 
+`git pull origin main --allow -unrelated-histories`
+
+If it ask allow message give "YES", then use push command to push the document.
 
