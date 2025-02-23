@@ -7,10 +7,29 @@ STEP 1: Git Installation
 ![Screenshot 2025-02-23 114659](https://github.com/user-attachments/assets/d129ef28-afd3-4ee6-8f4a-9380a39b3c9d)
 
 STEP 2: Created Github Account
+THARSHINI-27
 
 STEP 3: Docker Installation
 
 ![Screenshot 2025-02-23 114756](https://github.com/user-attachments/assets/17d3d0c3-9781-45f5-9209-176146b2b3b7)
 
 STEP 4:Created DockerHub Account
+THARSHINI2706
+
+STEP 5:EXECUTING GIT COMMANDS
+`git init`
+![Screenshot 2025-02-23 123518](https://github.com/user-attachments/assets/625394b3-e1b9-4c3a-b733-cfb1fbb58d7a)
+
+`git add`
+![Screenshot 2025-02-23 124556](https://github.com/user-attachments/assets/4d336031-6f5e-4c23-925a-1ac9ac039a0f)
+
+`git config --global user.name "THARSHINI-27"`
+![Screenshot 2025-02-23 124941](https://github.com/user-attachments/assets/f6a29bd8-a8b1-4061-b4b0-da835677ca68)
+
+`git config --global user.email "ptharshini2706@gmail.com"`
+![Screenshot 2025-02-23 124953](https://github.com/user-attachments/assets/0d47dbbb-e35d-471b-96ae-7b143c502b2d)
+
+`git commit -m "can add some text"`
+![Screenshot 2025-02-23 125448](https://github.com/user-attachments/assets/ea2edadd-2c0f-4dda-a864-65fc307c2ab3)
+
 
