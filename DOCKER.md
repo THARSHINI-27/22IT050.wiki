@@ -108,6 +108,47 @@ To run the Application on Browser
 
 ![image](https://github.com/user-attachments/assets/2ff15f4c-5f1a-4fba-91d1-c851b77db29a)
 
+STEP 11 : Docker Login 
+
+`docker login`
+
+![image](https://github.com/user-attachments/assets/27473050-372f-41fd-9acc-7f3e33cf44c0)
+
+STEP 12 : Docker Logout
+
+`docker logout`
+
+![image](https://github.com/user-attachments/assets/806eee84-4675-4079-9e22-ca47f58242a2)
+
+STEP 13 : Writing python code
+
+![image](https://github.com/user-attachments/assets/56c04421-e2d6-4045-964d-10d0e0c361f5)
+
+Python Version Checking:
+
+`python -V`
+
+![image](https://github.com/user-attachments/assets/bc3246d1-6f24-4202-a51e-c6bc5beb9b20)
+
+created simple python file and executed:
+
+created `hello-world.py` file
+
+Install `pip install flask` extension to execute
+
+To execute file `python file-name`
+
+BROWSER EXECUTION :
+
+`localhost:5000`
+
+![image](https://github.com/user-attachments/assets/ef763764-d8b3-4294-ae19-76b8b4e9c5bc)
+
+`localhost:5000\getdetails`
+
+![image](https://github.com/user-attachments/assets/f37cf568-dc7f-4279-9422-12d11c032994)
+
+
 
 
 
