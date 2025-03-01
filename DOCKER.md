@@ -62,3 +62,55 @@ STEP 7 : Docker Deletion
 
 ![image](https://github.com/user-attachments/assets/7590556f-571c-4083-b2dc-b8249a548a1c)
 
+STEP 8 : To pull Image from another source
+
+`docker pull docker/getting-started`
+
+![image](https://github.com/user-attachments/assets/296a7f0c-12e7-4b0c-91ae-444c9b90e548)
+
+STEP 9 : Another comment to check Docker Images
+
+`docker image ls`
+
+![image](https://github.com/user-attachments/assets/d2131e71-4341-46b5-8d61-5edf5068a336)
+
+`docker run docker/getting-started`
+
+![image](https://github.com/user-attachments/assets/5df624c2-f469-4394-9cc6-3549861023c4)
+
+ANOTHER WAY TO RUN THE DOCKER :
+
+`docker run -d docker/getting-started`
+
+![image](https://github.com/user-attachments/assets/2c0a084c-eda6-4032-9d6c-2685a3a92408)
+
+`docker ps`
+
+![image](https://github.com/user-attachments/assets/84a1d3d7-7949-4c5a-a876-d1ff8609bd14)
+
+STEP 9 : Run a Web Application inside the Docker
+
+`docker run -d -p 80:80 docker/getting-started`
+
+`-p` means Publish or Port 
+
+![image](https://github.com/user-attachments/assets/bbb5994d-e6dc-4d38-aa0e-d92f572e1739)
+
+STEP 10 : To change Port
+
+`-p host_port:container_port`
+
+![image](https://github.com/user-attachments/assets/a864e7b5-348a-4e23-b3e9-5ffccaef4b35)
+
+To run the Application on Browser
+
+`localhost:50`
+
+![image](https://github.com/user-attachments/assets/2ff15f4c-5f1a-4fba-91d1-c851b77db29a)
+
+
+
+
+
+
+
