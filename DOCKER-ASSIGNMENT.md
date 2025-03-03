@@ -38,7 +38,7 @@ docker tag <existing-image-id> tharshini27/22it050-personal-api:latest
 
 ![Screenshot 2025-03-03 201932](https://github.com/user-attachments/assets/ffcfc05b-e4e5-40c8-b08d-395eb6c6cef1)
 
-SSTEP 7 : DOCKER PUSH - personal-api
+STEP 7 : DOCKER PUSH - personal-api
 
 `docker push tharshini27/22it050-personal-api:latest`
 
