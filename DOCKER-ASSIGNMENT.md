@@ -72,7 +72,10 @@ STEP 11 : OUTPUT SCREENSHOTS
 
 ![Screenshot 2025-03-03 201702](https://github.com/user-attachments/assets/8e7934d1-0c1a-4c81-b986-d1d2920f65e5)
 
+![Screenshot 2025-03-03 201200](https://github.com/user-attachments/assets/d6588b41-e100-4f62-a639-2fcb8f003f01)
 
+
+![Screenshot 2025-03-03 201255](https://github.com/user-attachments/assets/a87f0f6f-5f8f-4cb7-a019-4b707bb5268d)
 
 
 ![Screenshot 2025-03-03 201737](https://github.com/user-attachments/assets/6627120a-adea-487d-8b93-d3a456dc4bed)
