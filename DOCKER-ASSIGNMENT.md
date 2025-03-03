@@ -66,6 +66,8 @@ STEP 10 : Docker compose
 
 STEP 11 : OUTPUT SCREENSHOTS 
 
+Testing my docker image and my friend docker image 
+
 ![Screenshot 2025-03-03 201524](https://github.com/user-attachments/assets/9268ca71-7da8-46d6-a60e-d9d8aee01754)
 
 ![Screenshot 2025-03-03 201549](https://github.com/user-attachments/assets/9fb44fe3-397e-4882-988d-dcaf92fbb9ba)
