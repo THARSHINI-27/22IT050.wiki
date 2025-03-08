@@ -30,6 +30,11 @@ OUTPUT:
 
 ![Screenshot 2025-03-08 153020](https://github.com/user-attachments/assets/d752daea-bc0c-4dfd-adcb-a6c8d1fcfc99)
 
+STEP 4 :  Setting up secret key and token
+
+![image](https://github.com/user-attachments/assets/a2fc27b9-35d5-4c17-8bd5-90b25e0a3ca2)
+
+
 ![image](https://github.com/user-attachments/assets/aff769ce-018e-4bc8-8c3c-268ce3a62f83)
 
 
