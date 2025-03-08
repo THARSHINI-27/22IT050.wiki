@@ -11,6 +11,10 @@ STEP 2 : Created hello-world.yml file to execute
 ![Screenshot 2025-03-08 125527](https://github.com/user-attachments/assets/400668f4-37f6-4415-9906-ea3e1db114ca)
 ![Screenshot 2025-03-08 125543](https://github.com/user-attachments/assets/3e82e10e-0bda-4403-8bc7-381efb28c2a2)
 ![Screenshot 2025-03-08 125617](https://github.com/user-attachments/assets/d0869539-7238-4daa-bb87-745e3160b9aa)
+
+OUTPUT:
+![image](https://github.com/user-attachments/assets/c31940f4-3ef8-4c30-9e29-1631e931e642)
+
 STEP 3 : Updating Pipeline 
 
 `docker-pipeline.yml`
@@ -21,3 +25,7 @@ STEP 3 : Updating Pipeline
 Docker Images Build
 
 ![Screenshot 2025-03-08 152150](https://github.com/user-attachments/assets/a3b82716-6211-4c18-959e-6fca0b0fba3f)
+
+OUTPUT:
+![Screenshot 2025-03-08 153020](https://github.com/user-attachments/assets/d752daea-bc0c-4dfd-adcb-a6c8d1fcfc99)
+
